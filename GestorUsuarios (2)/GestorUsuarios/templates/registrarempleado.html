@@ -1,0 +1,80 @@
+<div class="modal fade" id="modalEmpleado">
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+           
+            <div class="modal-header bg-info text-white">
+                <h4 class="modal-title">Registrar Empleado</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            
+            <div class="modal-body">
+                
+                <form method="POST" action="{{url_for('guardar_empleado')}}">
+
+                    <div class="mb-3">
+                        <label class="form-label">Documento</label>
+                        <input type="text" class="form-control" name="txtdocumento" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Nombre</label>
+                        <input type="text" class="form-control" name="txtnombre" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Apellido</label>
+                        <input type="text" class="form-control" name="txtapellido" required>
+                    </div>
+
+                    
+                    <div class="mb-3">
+                        <label>Cargo</label>
+                        <select name="txtcargo" class="form-select">
+                            <option value="Gerente">Gerente</option>
+                            <option value="Administrador">Administrador</option>
+                            <option value="Contador">Contador</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Horas Extras</label>
+                        <input type="number" class="form-control" name="txthoras" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Bonificación</label>
+                        <input type="number" step="0.01" class="form-control" name="txtbonificacion" required>
+                    </div>
+
+                    <!-- departamnetoss -->
+                    <div class="mb-3">
+                        <label>Área</label>
+                        <select class="form-select" name="txtarea">
+                            <option value="">Seleccione</option>
+                            <option value="RRHH">Recursos Humanos</option>
+                            <option value="Sistemas">Sistemas</option>
+                            <option value="Administracion">Administración</option>
+                            <option value="Contabilidad">Contabilidad</option>
+                            <option value="Cafeteria">Cafetería</option>
+                        </select>
+                    </div>
+
+                    <!-- pie -->
+                    <div class="modal-footer">
+                        <button type="submit" class="btn btn-success">
+                            Registrar
+                        </button>
+
+                        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">
+                            Cancelar
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>
